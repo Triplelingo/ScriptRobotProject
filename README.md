@@ -6,6 +6,9 @@
 사용자가 웹에 영어 대본을 업로드하면, Raspberry Pi 5 기반 로봇이 상대방 역할을 수행하며 발음 피드백을 제공한다.
 
 ---
+## Triplelingo로봇 시연 영상
+[![팀 Triplelingo 최종 발표시연영상](https://youtube.com)](https://www.youtube.com/watch?v=AlEG8A28KnE)
+---
 
 ## Triplelingo를 통해 할 수 있는 것 :3
 
