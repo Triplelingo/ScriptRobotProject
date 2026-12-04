@@ -4,13 +4,13 @@
 <img width="100%" alt="user_flow_img" src="https://github.com/user-attachments/assets/f003c6a6-df0e-4fa9-a013-e154bebbd757" />
 
 
-## 한마디로, 영어 대본 연습용 로봇 시스템
+## 한마디로, 영어 대본 연습용 로봇 시스템입니다!
 ![User Flow](docs/user_flow.svg)
 
-사용자가 웹에 영어 대본을 업로드하면, Raspberry Pi 5 기반 로봇이 상대방 역할을 수행하며 발음 피드백을 제공한다.
+사용자가 웹에 영어 대본을 업로드하면, Raspberry Pi 5 기반 로봇이 상대방 역할을 수행하며 발음 피드백을 제공합니다.
 
 ---
-# Triplelingo 로봇 시연 영상
+# Triplelingo 로봇 시연 영상 🤖
 <p align="center">
   <a href="https://www.youtube.com/watch?v=AlEG8A28KnE">
     <img src="https://img.youtube.com/vi/AlEG8A28KnE/maxresdefault.jpg" alt="팀 Triplelingo 최종 발표시연영상" width="600" />
@@ -19,13 +19,15 @@
 
 ---
 
-## Triplelingo를 통해 할 수 있는 것
+## Triplelingo를 통해 할 수 있는 것(이 부분 웹 설명으로 수정!!!!!!!!)
 
 ![Upload](docs/upload.jpeg)
 ![Robot](docs/robot.jpeg)
 ![History](docs/history.jpeg)
 
+---
 
+## Ollama 등 발음 점수와 서술 피드백 부분 상세 설명!!!!!!!!!!!
 
 ---
 
