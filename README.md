@@ -1,12 +1,16 @@
 # 저희 작품 Triplelingo를 소개합니다 🤖
-![Main image](docs/git_main.png)
+<img width="100%" alt="git_main" src="https://github.com/user-attachments/assets/6a0e28ec-1d8f-40cb-878e-28ee516ae9a8" />
+
+<img width="100%" alt="user_flow_img" src="https://github.com/user-attachments/assets/f003c6a6-df0e-4fa9-a013-e154bebbd757" />
+
+
+## 한마디로, 영어 대본 연습용 로봇 시스템
 ![User Flow](docs/user_flow.svg)
 
-영어 대본 연습용 로봇 시스템.  
 사용자가 웹에 영어 대본을 업로드하면, Raspberry Pi 5 기반 로봇이 상대방 역할을 수행하며 발음 피드백을 제공한다.
 
 ---
-## Triplelingo 로봇 시연 영상
+# Triplelingo 로봇 시연 영상
 <p align="center">
   <a href="https://www.youtube.com/watch?v=AlEG8A28KnE">
     <img src="https://img.youtube.com/vi/AlEG8A28KnE/maxresdefault.jpg" alt="팀 Triplelingo 최종 발표시연영상" width="600" />
