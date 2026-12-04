@@ -1,4 +1,5 @@
 # Triplelingo 🤖
+![Main image](docs/git_main.png)
 ![User Flow](docs/user_flow.svg)
 
 영어 대본 연습용 로봇 시스템.  
