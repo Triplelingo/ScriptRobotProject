@@ -7,7 +7,12 @@
 
 ---
 ## Triplelingo로봇 시연 영상
-[![팀 Triplelingo 최종 발표시연영상](https://youtube.com)](https://www.youtube.com/watch?v=AlEG8A28KnE)
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=AlEG8A28KnE">
+    <img src="https://img.youtube.com/vi/AlEG8A28KnE/maxresdefault.jpg" alt="팀 Triplelingo 최종 발표시연영상" width="600" />
+  </a>
+</p>
+
 ---
 
 ## Triplelingo를 통해 할 수 있는 것 :3
