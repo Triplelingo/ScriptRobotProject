@@ -37,13 +37,13 @@
 - 카드의 버튼은 **미리보기**(감정 분석 결과 확인), **연습 시작**(역할 선택으로 이동), **삭제**(대사까지 함께 삭제, 복구 불가) 세 가지입니다.
 
 ### 3. 대본 미리보기 · 감정 수정
-<img width="800" alt="preview" src="https://github.com/user-attachments/assets/..." />
+<img width="796" height="494" alt="image" src="https://github.com/user-attachments/assets/6abeccdf-e7e1-43de-83b7-0d7c67eccc03" />
 - 등장인물 수, 전체 대사 수, 감정 분류 상태를 요약해서 보여 줍니다.
 - 대사를 **인물 · 대사 · 감정** 표로 보여 주고, 인물별로 걸러 볼 수 있습니다.
 - AI가 붙인 **감정 태그를 클릭하면** 다른 감정으로 바꿀 수 있고, 바꾼 내용은 DB에 바로 저장됩니다. 이 감정은 로봇의 목소리 스타일과 고갯짓 동작에 반영됩니다.
 
 ### 4. 역할 · 목소리 선택
-<img width="800" alt="character" src="https://github.com/user-attachments/assets/..." />
+<img width="838" height="430" alt="image" src="https://github.com/user-attachments/assets/d89a1923-8086-42e1-9b35-0327fd5d5db9" />
 - 등장인물 중 **내가 연기할 역할**을 고릅니다. 고르지 않은 인물은 로봇이 AI 음성으로 연기합니다.
 - 인물마다 **AI 목소리**(여성 · 남성)를 고를 수 있습니다. 목소리를 누르면 그 인물의 첫 대사로 미리듣기가 재생되고, 고른 목소리는 대본별로 기억됩니다.
 - 🎧 **그냥 듣기 모드**를 고르면 마이크 없이 모든 대사를 로봇 음성으로 이어서 들을 수 있습니다.
@@ -59,7 +59,7 @@
 - 로봇 연결이 끊기거나 음성 생성에 실패하거나 서버에 연결되지 않으면 경고가 표시됩니다.
 
 ### 6. 결과 리포트
-<img width="100%" alt="result" src="https://github.com/user-attachments/assets/..." />
+<img width="1322" height="626" alt="image" src="https://github.com/user-attachments/assets/ad9db8f1-f7c8-4876-ab6f-f2e92f3e8e0f" />
 - 연습을 마치면 **최종 종합 점수**와 함께 영역별 평균 점수를 보여 줍니다.
   - **정확도(Accuracy)**: 단어와 음소를 얼마나 정확하게 발음했는지
   - **유창성(Fluency)**: 리듬과 끊김 없이 자연스럽게 말했는지
