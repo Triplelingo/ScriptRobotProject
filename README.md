@@ -103,16 +103,7 @@
 Triplelingo는 **정량적 음성 분석·합성(Azure Speech SDK)** 과 **정성적 언어 피드백 생성(Ollama · Mistral)** 을 연계한 **하이브리드 AI 파이프라인**으로 동작합니다.
 > 📊 Azure는 "얼마나 틀렸는지"를 측정하고, 🦙 Ollama는 "왜 틀렸고 어떻게 고칠지"를 설명합니다.
 
-```mermaid
-flowchart LR
-    A["🎙️ 브라우저 녹음<br/>(WebM)"] --> B["🔄 16kHz Mono PCM WAV 변환<br/>(메모리 기반)"]
-    B --> C["☁️ Azure<br/>Pronunciation Assessment"]
-    C --> D{"발음·유창성<br/>80점 이상?"}
-    D -- "예" --> E["👏 즉시 칭찬 피드백"]
-    D -- "아니오" --> F["🦙 Ollama (Mistral)<br/>맞춤 코칭 생성"]
-    E --> G["📊 결과 리포트"]
-    F --> G
-```
+![AI Pipeline](docs/ai_pipeline.svg)
 
 ### 1. 전체 동작 흐름 (Azure ↔ Ollama 연계)
 
