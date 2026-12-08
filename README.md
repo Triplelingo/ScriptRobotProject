@@ -91,7 +91,65 @@
 
 ---
 
-## Ollama 등 발음 점수와 서술 피드백 부분 상세 설명!!!!!!!!!!!
+
+## 🤖 AI 파이프라인 (Azure Speech × Ollama)
+
+![Azure](https://img.shields.io/badge/Azure_Speech-0078D4?logo=microsoftazure&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white)
+![Mistral](https://img.shields.io/badge/Mistral_7B-FF7000?logo=mistralai&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![DistilRoBERTa](https://img.shields.io/badge/DistilRoBERTa-FFD21E?logo=huggingface&logoColor=black)
+
+Triplelingo는 **정량적 음성 분석·합성(Azure Speech SDK)** 과 **정성적 언어 피드백 생성(Ollama · Mistral)** 을 연계한 **하이브리드 AI 파이프라인**으로 동작합니다.
+> 📊 Azure는 "얼마나 틀렸는지"를 측정하고, 🦙 Ollama는 "왜 틀렸고 어떻게 고칠지"를 설명합니다.
+
+```mermaid
+flowchart LR
+    A["🎙️ 브라우저 녹음<br/>(WebM)"] --> B["🔄 16kHz Mono PCM WAV 변환<br/>(메모리 기반)"]
+    B --> C["☁️ Azure<br/>Pronunciation Assessment"]
+    C --> D{"발음·유창성<br/>80점 이상?"}
+    D -- "예" --> E["👏 즉시 칭찬 피드백"]
+    D -- "아니오" --> F["🦙 Ollama (Mistral)<br/>맞춤 코칭 생성"]
+    E --> G["📊 결과 리포트"]
+    F --> G
+```
+
+### 1. 전체 동작 흐름 (Azure ↔ Ollama 연계)
+
+1. **🔄 음성 전처리 (WebM → PCM WAV)**
+   브라우저에서 녹음된 음성을 FastAPI 서버에서 메모리(`io.BytesIO`) 기반으로 16kHz Mono 16-bit PCM WAV로 변환해, 디스크 입출력 지연을 줄입니다.
+
+2. **☁️ 발음 정밀 평가 (Azure Pronunciation Assessment)**
+   대본 기준 문장(Reference Text)과 사용자 음성을 비교해 **정확도(Accuracy) · 유창성(Fluency) · 완성도(Completeness) · 발음 종합(Pronunciation)** 점수를 산출하고, 단어별 상태(정상 / 발음 오류 / 누락)를 추출합니다.
+
+3. **🦙 조건부 로컬 LLM 피드백 (Azure 점수 → Ollama)**
+   - **80점 이상**: 즉시 칭찬 피드백을 반환해 불필요한 지연을 줄입니다.
+   - **80점 미만**: Azure 분석 결과(원문 문장, 실제 인식된 발화, 오류·누락 단어)를 프롬프트로 구성해 로컬 **Ollama(Mistral)** 에 전달하고, 누락 단어 · 발음 유의점 · 억양·흐름 개선 사항을 **1~2문장의 맞춤형 코칭**으로 생성합니다.
+   - Ollama가 꺼져 있으면 **고정 문구 피드백으로 자동 대체**되어 연습이 끊기지 않습니다.
+
+4. **🎭 감정 반영 음성 합성 (Azure Neural TTS + SSML)**
+   대사의 감정 태그(`joy`, `sadness`, `anger`, `fear` 등)에 맞춰 SSML(`mstts:express-as`, 발화 속도·음높이 조절)을 생성해 감정이 실린 AI 상대역 음성을 출력합니다.
+   (감정 태그는 DistilRoBERTa가 앞 3줄 문맥을 반영해 분류합니다.)
+
+### 2. 피드백 예시
+
+| 항목 | 내용 |
+|------|------|
+| 📄 원문 | `I would like to book a table for two.` |
+| 🎙️ 인식된 발화 | `I like to book table for two.` |
+| ☁️ Azure 결과 | 정확도 72 · 유창성 78 · 누락 단어: `would`, `a` |
+| 🦙 Ollama 피드백 | "would와 a가 빠졌어요. 'would like'를 한 덩어리로 부드럽게 이어서 말해 보세요." |
+
+> ⚠️ 위 값은 예시입니다. 실제 결과 화면 캡처로 교체하면 더 좋아요.
+
+### 3. 왜 Azure와 Ollama를 함께 썼는가?
+
+| | ☁️ Azure Speech SDK | 🦙 Ollama (Mistral) |
+|---|---|---|
+| **환경** | Cloud | Local (`localhost:11434`) |
+| **역할** | 음소·단어 단위 발음 평가, 감정 스타일 TTS | 점수로는 알 수 없는 구체적 교정 설명 |
+| **강점** | 높은 평가 정확도, 자연스러운 음성 | 외부 LLM API 비용 없음, 평가 텍스트를 외부 LLM으로 보내지 않음 |
+
 
 ---
 
