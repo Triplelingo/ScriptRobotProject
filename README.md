@@ -10,7 +10,9 @@
 사용자가 웹에 영어 대본을 업로드하면, Raspberry Pi 5 기반 로봇이 상대방 역할을 수행하며 발음 피드백을 제공합니다.
 
 ---
-# Triplelingo 로봇 시연 영상 🤖
+# 주요한 3가지 PART!(로봇/웹/AI) 🫸🫷
+## 👉 로봇 PART
+### Triplelingo 로봇 시연 영상 🤖
 <p align="center">
   <a href="https://www.youtube.com/watch?v=AlEG8A28KnE">
     <img src="https://img.youtube.com/vi/AlEG8A28KnE/maxresdefault.jpg" alt="팀 Triplelingo 최종 발표시연영상" width="600" />
@@ -19,7 +21,8 @@
 
 ---
 
-## Triplelingo를 통해 할 수 있는 것
+## 👉 웹 PART 
+### 🖥️ 웹 서비스 화면
 
 웹에서 **대본 선택 → 감정 확인 → 역할 선택 → 로봇과 대화 연습 → 결과 리포트 → 연습 기록** 순서로 진행됩니다.
 
@@ -91,7 +94,8 @@
 
 ---
 
-## 🤖 AI 파이프라인: 점수는 클라우드, 코칭은 로컬
+## 👉 AI PART 
+### 🤖 AI 파이프라인: 점수는 클라우드, 코칭은 로컬
 
 ![Azure](https://img.shields.io/badge/Azure_Speech-0078D4?logo=microsoftazure&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white)
